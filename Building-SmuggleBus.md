@@ -23,12 +23,10 @@ mkdir $mount/tce/optional
 wget http://distro.ibiblio.org/tinycorelinux/8.x/x86/tcz/python.tcz  -P $mount/tce/optional/
 wget http://distro.ibiblio.org/tinycorelinux/8.x/x86/tcz/openssl.tcz -P $mount/tce/optional/
 wget http://distro.ibiblio.org/tinycorelinux/8.x/x86/tcz/ntfs-3g.tcz -P $mount/tce/optional/
-wget http://distro.ibiblio.org/tinycorelinux/8.x/x86/tcz/scsi-4.8.17-tinycore.tcz -P $mount/tce/optional/
 	
 echo "python.tcz
 openssl.tcz
-ntfs-3g.tcz
-scsi-4.8.17-tinycore.tcz" > $mount/tce/onboot.lst
+ntfs-3g.tcz" > $mount/tce/onboot.lst
 
 git clone https://github.com/addenial/smugglebus.git
 cp -r smugglebus/home/ $mount
