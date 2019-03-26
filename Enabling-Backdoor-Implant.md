@@ -25,3 +25,7 @@ The following is the execution flow:
 		• Deletes hacked spoolsv.exe and restores original exe
 		• Fixes temporarily modified service permissions
 		• Service is started, resumes normal operation
+
+
+
+As of most recent testing, Microsoft Defender flagged all but TEMPLATE #3 ;)
