@@ -44,9 +44,10 @@ If you would rather build SmuggleBus from scratch, the easiest method is using t
 
       <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s6.png" width="350">
 
-8. Lastly, plug in your freshly imaged tiny core USB and run the below bash script to convert tiny core linux to smugglebus
+8. Lastly, plug in your freshly imaged tiny core USB and run the below bash script to convert tiny core linux to smugglebus:
 
 
+   https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/tinycore2smugglebus.sh
 
 ```
 #!/bin/bash
