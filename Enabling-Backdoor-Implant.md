@@ -29,3 +29,4 @@ The following is the execution flow:
 
 
 As of most recent testing, Microsoft Defender flagged all but TEMPLATE #3 ;)
+More to come soon..
