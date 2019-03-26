@@ -1,7 +1,7 @@
 By default, the captured SAM, SYSTEM, SECURITY, and SOFTWARE hives will be saved onto SmuggleBus home folder (/home/tc). These registry hives contain sensitive data, including the local account password hashes, which raises a security concern in the event your flash drive is lost or misplaced.
 
 
-To address this concern, encryption mode can be enabled in which files get encrypted prior being written to flash drive storage. This is accomplished by a combination of symmetric and asymmetric cryptography. To enable encryption mode simply drop your public key under /home/tc/public_key.pem. To assist with creating the key pair and decryption, two shell scripts have been created and saved under the [Encryption folder in the GitHub project](https://github.com/addenial/smugglebus/tree/master/encryption). 
+To address this concern, encryption mode can be enabled in which files get encrypted prior being written to flash drive storage. This is accomplished by a combination of symmetric and asymmetric cryptography. To enable encryption mode simply drop your public key under /home/tc/public_key.pem. To assist with creating the key pair and decryption, two shell scripts have been created and saved under the [Encryption](https://github.com/addenial/smugglebus/tree/master/encryption) folder in the GitHub project. 
 
 
 Setup:
