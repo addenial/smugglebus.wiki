@@ -1,6 +1,31 @@
+# Using premade ISO
+The quickest way to start using SmuggleBus is to download the premade ISO from the releases page.
 
-1. Download TC CorePlus (106MB) from http://www.tinycorelinux.net/downloads.html
+Download: 
+
+`wget https://github.com/addenial/smugglebus/releases/download/1.1/smugglebus.iso.tar.gz`
+
+Extract: 
+
+`tar -zxvf smugglebus.iso.tar.gz`
+
+Image onto your USB drive (`lsblk` or `fdisk -l` to confirm you got the right drive, in below example USB is /dev/sdb):
+
+`dd if=/dev/sdb of=smugglebus.iso bs=4M status=progress`
+
+The premade ISO extracts to 2GB, so if you are using a larger flash drive and would like to use all available storage, I suggest using [GParted](https://gparted.org/) to resize the partition. 
+
+# Building from source
+If you would rather build SmuggleBus from scratch, the easiest method is using the tc-install utility on TC CorePlus.
+
+1. Download TC CorePlus (106MB) from http://www.tinycorelinux.net/downloads.html, image it onto your device of choice, then boot into it. 
+
+2. 
+
+
+
 2. Image onto USB Device (or mount in VMware) then boot into tiny core linux. 
+
     a) Imaging in Linux example:
 	dd if=CorePlus-current.iso of=/dev/sdX bs=64k
     b) Windows: 
