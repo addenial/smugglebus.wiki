@@ -20,25 +20,33 @@ If you would rather build SmuggleBus from scratch, the easiest method is using t
 
 1. Download TC CorePlus (106MB) from http://www.tinycorelinux.net/downloads.html, image it onto your device of choice, then boot into it. 
 
-2. 
+2. Click on tc-install and select your disk:
+
       <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s1.png" width="350">
 
-3. 
+3. Use Ext2 as the partition (no journaling overhead):
+
       <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s2.png" width="350">
 
-4. 
+4. Type in "home=sda1 opt=sda1" to make these directories persistent between reboots:
+
       <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s3.png" width="350">
 
-5.   
+5. Select “Core Only (Text Based Interface)” for the installation:
+
       <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s4.png" width="350">
 
-6. 
+6. Proceed :)
+
       <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s5.png" width="350">
 
-7. 
+7. Success screen:
+
       <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s6.png" width="350">
 
-8.    
+8. Lastly, plug in your freshly imaged tiny core USB and run the below bash script to convert tiny core linux to smugglebus
+
+
 
 ```
 #!/bin/bash
