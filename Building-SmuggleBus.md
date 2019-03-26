@@ -21,22 +21,24 @@ If you would rather build SmuggleBus from scratch, the easiest method is using t
 1. Download TC CorePlus (106MB) from http://www.tinycorelinux.net/downloads.html, image it onto your device of choice, then boot into it. 
 
 2. 
+      <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s1.png" width="350">
 
+3. 
+      <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s2.png" width="350">
 
+4. 
+      <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s3.png" width="350">
 
-2. Image onto USB Device (or mount in VMware) then boot into tiny core linux. 
+5.   
+      <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s4.png" width="350">
 
-    a) Imaging in Linux example:
-	dd if=CorePlus-current.iso of=/dev/sdX bs=64k
-    b) Windows: 
-        https://etcher.io/
-        https://unetbootin.github.io/
-    c) VMware:
-        To avoid driver issues, use USB 2.0 compatibility. 
-3. Once tiny core finished booting, plug in a USB drive run the "TC_Install" installer
+6. 
+      <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s5.png" width="350">
 
+7. 
+      <img src="https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/images/s6.png" width="350">
 
-
+8.    
 
 ```
 #!/bin/bash
@@ -60,3 +62,6 @@ cp -r smugglebus/home/ $mount
 chown -R 1001:staff $mount/home/tc/. 
 chmod +x $mount/home/tc/startup.sh
 ```
+
+# VMware
+SmuggleBus VMDK format can be downloaded from releases page. To avoid driver issues, use USB 2.0 compatibility. SmuggleBus does not currently support SCSI, so if testing in virtual environment make sure to specify SATA for the bus type. 
