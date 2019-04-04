@@ -11,7 +11,7 @@ Extract:
 
 Image onto your USB drive (`lsblk` or `fdisk -l` to confirm you got the right drive, in below example USB is /dev/sdb):
 
-`dd if=/dev/sdb of=smugglebus.iso bs=4M status=progress`
+`dd if=smugglebus.iso of=/dev/sdb bs=4M status=progress`
 
 The premade ISO extracts to 2GB, so if you are using a larger flash drive and would like to use all available storage, I suggest using [GParted](https://gparted.org/) to resize the partition. 
 
