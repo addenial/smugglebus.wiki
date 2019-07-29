@@ -16,7 +16,9 @@ Image onto your USB drive (`lsblk` or `fdisk -l` to confirm you got the right dr
 The premade ISO extracts to 1GB, so if you are using a larger flash drive and would like to use all available storage, I suggest using [GParted](https://gparted.org/) to resize the partition. 
 
 # Building from source
-If you would rather build SmuggleBus from scratch, the easiest method is using the build script https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/build_smugglebus.sh . This build script will use a clean tc image from releases and make appropriate modifications https://github.com/addenial/smugglebus/releases/download/1.5/tc_clean.iso.zip . If you are v paranoid and would rather create fresh tiny core iso yourself, i suggest using the tc-install utility on TC CorePlus, and modifying build script to use that rather than tc_clean.iso in this repository. To create fresh image:
+If you would rather build SmuggleBus from scratch, the easiest method is using the build script https://github.com/addenial/smugglebus/blob/master/build%20source/smugglebus/build_smugglebus.sh . This build script will use a clean tc image from releases (https://github.com/addenial/smugglebus/releases/download/1.5/tc_clean.iso.zip) and make appropriate modifications. 
+
+If you are v paranoid and would rather create fresh tiny core iso yourself, I suggest using the tc-install utility on TC CorePlus, and modifying the build script to use that rather than tc_clean.iso in my repository. To create fresh image:
 
 1. Download TC CorePlus (106MB) from http://www.tinycorelinux.net/downloads.html, image it onto your device of choice, then boot into it. 
 
