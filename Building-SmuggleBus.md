@@ -112,5 +112,3 @@ rmdir $mount
 echo "DONE!"
 ```
 
-# VMware
-SmuggleBus VMDK format can be downloaded from releases page. To avoid driver issues, use USB 2.0 compatibility. SmuggleBus does not currently support SCSI, so if testing in virtual environment make sure to specify SATA for the bus type. 
