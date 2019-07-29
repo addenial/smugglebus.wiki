@@ -3,7 +3,7 @@ The quickest way to start using SmuggleBus is to download the premade ISO from t
 
 Download: 
 
-`wget https://github.com/addenial/smugglebus/releases/download/1.1/smugglebus.iso.tar.gz`
+`wget https://github.com/addenial/smugglebus/releases/download/2.0/smugglebus.iso.tar.gz`
 
 Extract: 
 
@@ -11,9 +11,9 @@ Extract:
 
 Image onto your USB drive (`lsblk` or `fdisk -l` to confirm you got the right drive, in below example USB is /dev/sdb):
 
-`dd if=smugglebus.iso of=/dev/sdb bs=4M status=progress`
+`dd if=smugglebus.iso of=/dev/sdb bs=1M status=progress`
 
-The premade ISO extracts to 2GB, so if you are using a larger flash drive and would like to use all available storage, I suggest using [GParted](https://gparted.org/) to resize the partition. 
+The premade ISO extracts to 1GB, so if you are using a larger flash drive and would like to use all available storage, I suggest using [GParted](https://gparted.org/) to resize the partition. 
 
 # Building from source
 If you would rather build SmuggleBus from scratch, the easiest method is using the tc-install utility on TC CorePlus.
